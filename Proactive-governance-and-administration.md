@@ -20,7 +20,7 @@ _Some_ customers have existing processes that rely on email to notify app makers
 
 Below is an overview of the samples and where necessary, how to deploy them:
 
-## Solution name: Proactive governance examples
+### Solution name: Proactive governance examples
 
 This solution contains several Power Automate flows demonstrating alternative approaches to some of the most common governance and administration processes. Please note: you will need to reconfigure various actions in the flows for your needs.
 
@@ -28,13 +28,13 @@ This solution contains several Power Automate flows demonstrating alternative ap
 * Overshared app management
 * Orphaned app management
 
-## Adaptive cards in Teams
+### Adaptive cards in Teams
 
 One of the key reasons for implementing adaptive cards in Teams chat is based on customer feedback, that _users spend more time in Teams than they do Outlook_. They are more likely to respond to an IM message, whereas responses to email can be delayed, and the common theme that customers ask for ways to make app makers more compliant makes adaptive cards in Teams chat an exciting area to explore.
 
 Adaptive cards present opportunities to request the information you need from the user directly, offering a simple and rapid means of capturing vital information.
 
-## New Power App risk assessment
+# New Power App risk assessment
 
 This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  When detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
 

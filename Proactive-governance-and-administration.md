@@ -16,13 +16,13 @@ These topics provided an opportunity to put together some example solutions for 
 * Finding help from the Champions community
 * _Reassigning orphaned apps_
 
-_Some_ customers have existing processes that rely on email to notify app makers or line managers reading the mail and taking an action.  The uptake of these processes is usually low, often customers need to build follow up procedures in instances where the maker/ line manager has not fulfilled the action required of them.
+_Some_ customers have existing processes that rely on email to notify app makers or line managers reading the mail and taking an action.  The uptake is usually low, often customers need to build follow up procedures in instances where the maker/ line manager has not fulfilled the action required of them.
 
 Below is an overview of the samples and where necessary, how to deploy them:
 
 ### Solution name: Proactive governance examples
 
-This solution contains several Power Automate flows demonstrating alternative approaches to some of the most common governance and administration processes. Please note: you will need to reconfigure various actions in the flows for your needs.
+This solution contains several Power Automate flows demonstrating alternative approaches to some of the most common governance and administration processes: 
 
 * New Power App risk assessment
 * Overshared app management
@@ -55,4 +55,5 @@ I invite you to think about your current risk assessment process. Having insight
 
 <img src="https://github.com/self-service-coe/proactive-governance-and-administration/blob/main/Screenshot-new-app-detection-risk-assessment.png" width="500" height="auto"></img>
 
+# Overshared app management
 

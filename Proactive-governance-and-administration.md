@@ -53,6 +53,6 @@ I invite you to think about your current risk assessment process. Having insight
 
 ### Screenshot of the adaptive card
 
-![Screenshot of the new app detection risk assessment adaptive card](https://github.com/self-service-coe/proactive-governance-and-administration/blob/main/Screenshot-new-app-detection-risk-assessment.png =250x250)
+<img src="https://github.com/self-service-coe/proactive-governance-and-administration/blob/main/Screenshot-new-app-detection-risk-assessment.png" width="500px"; height="auto"></img>
 
 
